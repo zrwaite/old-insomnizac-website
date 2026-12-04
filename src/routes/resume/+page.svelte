@@ -1,7 +1,7 @@
 <script lang="ts">
 	import Newtab from "$lib/components/icons/newtab.svelte"
 
-	let resumeSrc = "https://storage.googleapis.com/insomnizac_public/dynamic/resume.pdf"
+		let resumeSrc = ""
 </script>
 <article>
 	<h1>Resume</h1>
